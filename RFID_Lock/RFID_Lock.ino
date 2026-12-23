@@ -187,7 +187,7 @@ void loop() {
     }
     Serial.println();
 
-    // Check if the card is authorized (replace this with your own authorized card UID)
+    // Authorize the configured card using its UID and authenticated card secret.
     if (isAuthorizedCard(mfrc522.uid.uidByte)) {
       Serial.println("Access granted!");
       unlockDoor();  // Unlock the door
